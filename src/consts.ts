@@ -75,4 +75,10 @@ export const PROJECTS: Project[] = [
       },
     ],
   },
+  {
+    name: 'showtimes',
+    description: "what's on at local cinemas",
+    tech: 'react · fastapi · postgres',
+    href: 'https://showtimes.jono.solutions',
+  },
 ];
