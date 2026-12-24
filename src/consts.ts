@@ -9,8 +9,10 @@ export const SITE = {
   /** The big low-res title shown at the top of the page. */
   title: 'Jono.Solutions',
   email: 'jono.warren@gmail.com',
+  /** The <title> shown in browser tabs and Google results. */
+  seoTitle: "Solutions by Jono for Jono's",
   /** Used for the meta description / SEO. */
-  description: 'Jono.Solutions — projects by Jono Warren.',
+  description: "Solutions by Jono for Jono's",
 };
 
 /** Bio shown under the title — one fact per line, rendered as written. */
